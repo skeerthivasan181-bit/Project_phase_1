@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#f2f4f7"/>
+  <path d="M260 260h280l40 180H220l40-180z" fill="#e2e8f0" stroke="#0f172a" stroke-width="12"/>
+  <path d="M320 260c0-44 36-80 80-80s80 36 80 80" fill="none" stroke="#0f172a" stroke-width="12"/>
+  <text x="400" y="560" font-family="Arial, Helvetica, sans-serif" font-size="28" text-anchor="middle" fill="#475569">Handbag</text>
+</svg>
+

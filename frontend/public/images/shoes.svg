@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#f2f4f7"/>
+  <path d="M100 420c140-40 180-60 240-120 52 64 144 88 220 96 40 4 60 14 60 44H100z" fill="#e2e8f0" stroke="#0f172a" stroke-width="12"/>
+  <text x="400" y="560" font-family="Arial, Helvetica, sans-serif" font-size="28" text-anchor="middle" fill="#475569">Shoes</text>
+</svg>
+
